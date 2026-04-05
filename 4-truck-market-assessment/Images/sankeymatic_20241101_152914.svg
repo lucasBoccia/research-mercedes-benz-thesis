@@ -1,0 +1,85 @@
+<svg height="600" width="1000" xmlns="http://www.w3.org/2000/svg">
+<title>Your Diagram Title</title>
+<!-- Generated with SankeyMATIC: 1.11.2024, 15:29:14 -->
+<rect height="600" width="1000" fill="#ffffff"></rect>
+<g transform="translate(12,18)">
+<g id="sankey_flows">
+<path id="flow0" d="M20 93.38773C145.91681 93.38773 193.88512 95.59951 319.80193 95.59951" fill="none" stroke-width="186.77545" stroke="#D1D1D1" opacity="0.45"><title>Natural gas → A: 69.00</title></path>
+<path id="flow4" d="M339.80193 95.59951C463.50512 95.59951 510.63014 98.11412 634.33333 98.11412" fill="none" stroke-width="186.77545" stroke="#D1D1D1" opacity="0.45"><title>A → B: 69.00</title></path>
+<path id="flow5" d="M20 462.80963C278.02 462.80963 376.31333 256.46722 634.33333 256.46722" fill="none" stroke-width="129.93075" stroke="#D1D1D1" opacity="0.45"><title>Hydrogen as coproduct → B: 48.00</title></path>
+<path id="flow6" d="M654.33333 4.7264v102.86184L956 109.00022v-102.86184z" fill="#0F9ED5" stroke-width="0.5" stroke="#0F9ED5" opacity="0.45"><title>B → Refining: 38.00</title></path>
+<path id="flow7" d="M654.33333 149.54504C781.03333 149.54504 829.3 185.18202 956 185.18202" fill="none" stroke-width="83.91361" stroke="#0F9ED5" opacity="0.45"><title>B → Ammonia production: 31.00</title></path>
+<path id="flow1" d="M20 256.19003C145.91681 256.19003 193.88512 224.17682 319.80193 224.17682" fill="none" stroke-width="70.37916" stroke="#D1D1D1" opacity="0.45"><title>Mineral coal → A: 26.00</title></path>
+<path id="flow12" d="M654.33333 280.8563C781.03333 280.8563 829.3 487.61829 956 487.61829" fill="none" stroke-width="70.37916" stroke="#097BA7" opacity="0.45"><title>B → Others (ex: Heating): 26.00</title></path>
+<path id="flow10" d="M654.33333 218.59782C781.03333 218.59782 829.3 356.9098 956 356.9098" fill="none" stroke-width="32.48269" stroke="#097BA7" opacity="0.45"><title>B → Methanol production: 12.00</title></path>
+<path id="flow9" d="M654.33333 196.9427C781.03333 196.9427 829.3 301.02968 956 301.02968" fill="none" stroke-width="10.82756" stroke="#0F9ED5" opacity="0.45"><title>B → Others: 4.00</title></path>
+<path id="flow11" d="M654.33333 240.25295C781.03333 240.25295 829.3 412.78993 956 412.78993" fill="none" stroke-width="10.82756" stroke="#097BA7" opacity="0.45"><title>B → Direct reduction: 4.00</title></path>
+<path id="flow2" d="M20 326.55202C145.91681 326.55202 193.88512 260.31381 319.80193 260.31381" fill="none" stroke-width="1.89482" stroke="#D1D1D1" opacity="0.45"><title>Petrol → A: 0.70</title></path>
+<path id="flow3" d="M20 362.67184C145.91681 362.67184 193.88512 262.20863 319.80193 262.20863" fill="none" stroke-width="1.89482" stroke="#D1D1D1" opacity="0.45"><title>Electricity/Others → A: 0.70</title></path>
+<path id="flow8" d="M654.33333 191.51538C781.03333 191.51538 829.3 261.37736 956 261.37736" fill="none" stroke-width="1" stroke="#0F9ED5" opacity="0.45"><title>B → Transport: 0.01</title></path>
+</g>
+<g id="sankey_nodes">
+<g class="node">
+<rect id="r0" class="for_r0" x="0" y="0" height="186.77545" width="20" fill="#D1D1D1" fill-opacity="1"><title>Natural gas:
+69.00</title></rect>
+</g>
+<g class="node">
+<rect id="r1" class="for_r1" x="318.66667" y="41.12966" height="260.94425" width="20" fill="#D1D1D1" fill-opacity="1" transform="translate(1.13526,-38.91787)"><title>A:
+96.40</title></rect>
+</g>
+<g class="node">
+<rect id="r2" class="for_r2" x="0" y="221.00045" height="70.37916" width="20" fill="#D1D1D1" fill-opacity="1"><title>Mineral coal:
+26.00</title></rect>
+</g>
+<g class="node">
+<rect id="r3" class="for_r3" x="0" y="325.60461" height="1.89482" width="20" fill="#D1D1D1" fill-opacity="1"><title>Petrol:
+0.70</title></rect>
+</g>
+<g class="node">
+<rect id="r4" class="for_r4" x="0" y="361.72443" height="1.89482" width="20" fill="#D1D1D1" fill-opacity="1"><title>Electricity/Others:
+0.70</title></rect>
+</g>
+<g class="node">
+<rect id="r5" class="for_r5" x="637.33333" y="85.59893" height="316.7062" width="20" fill="#D1D1D1" fill-opacity="1" transform="translate(-3,-80.87254)"><title>B:
+117.00</title></rect>
+</g>
+<g class="node">
+<rect id="r6" class="for_r6" x="0" y="397.84425" height="129.93075" width="20" fill="#D1D1D1" fill-opacity="1"><title>Hydrogen as coproduct:
+48.00</title></rect>
+</g>
+<g class="node">
+<rect id="r7" class="for_r7" x="956" y="6.13838" height="102.86184" width="20" fill="#0F9ED5" fill-opacity="1"><title>Refining:
+38.00</title></rect>
+</g>
+<g class="node">
+<rect id="r8" class="for_r8" x="956" y="143.22522" height="83.91361" width="20" fill="#0F9ED5" fill-opacity="1"><title>Ammonia production:
+31.00</title></rect>
+</g>
+<g class="node">
+<rect id="r9" class="for_r9" x="956" y="261.36383" height="0.02707" width="20" fill="#0F9ED5" fill-opacity="1"><title>Transport:
+0.01</title></rect>
+</g>
+<g class="node">
+<rect id="r10" class="for_r10" x="956" y="295.6159" height="10.82756" width="20" fill="#0F9ED5" fill-opacity="1"><title>Others:
+4.00</title></rect>
+</g>
+<g class="node">
+<rect id="r11" class="for_r11" x="956" y="340.66846" height="32.48269" width="20" fill="#097BA7" fill-opacity="1"><title>Methanol production:
+12.00</title></rect>
+</g>
+<g class="node">
+<rect id="r12" class="for_r12" x="956" y="407.37615" height="10.82756" width="20" fill="#097BA7" fill-opacity="1"><title>Direct reduction:
+4.00</title></rect>
+</g>
+<g class="node">
+<rect id="r13" class="for_r13" x="956" y="452.42871" height="70.37916" width="20" fill="#097BA7" fill-opacity="1"><title>Others (ex: Heating):
+26.00</title></rect>
+</g>
+<g class="node">
+<rect id="r14" class="for_r14" x="0" y="562" height="0" width="20" fill="#747474" fill-opacity="1"><title>Losses:
+0.00</title></rect>
+</g>
+</g>
+<g id="sankey_labels" font-family="sans-serif" font-size="25px" fill="#000000">
+</g>
+</g></svg>
